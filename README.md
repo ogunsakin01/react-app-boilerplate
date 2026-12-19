@@ -421,9 +421,19 @@ Version bumps go through [Changesets](https://github.com/changesets/changesets):
 2. Run `pnpm changeset` and answer the prompts. It writes a markdown file to `.changeset/`.
 3. Commit that markdown file with your PR.
 4. After the PR merges to `main`, the [Release](./.github/workflows/release.yml) workflow opens a "Version Packages" PR that consumes the changeset and bumps versions.
-5. When you merge the Version Packages PR, the workflow runs `pnpm changeset publish` and pushes to npm with provenance.
+5. When you merge the Version Packages PR, the workflow runs lint, typecheck and tests, then `pnpm changeset publish` pushes to npm with provenance.
 
-Repo secrets required: `NPM_TOKEN` (automation token with publish + provenance permission).
+The Version Packages PR is opened by `GITHUB_TOKEN`, so GitHub doesn't run CI on it. The release job runs the checks itself before publishing.
+
+### Publishing setup
+
+The workflow needs one repo secret, `NPM_TOKEN`:
+
+1. On [npmjs.com](https://www.npmjs.com/), go to your avatar → **Access Tokens** → **Generate New Token** → **Granular Access Token**.
+2. Give it **Read and write** access to `create-atomic-react` and the `@react-app-boilerplate` scope. If your account requires 2FA to publish, tick **Bypass two-factor authentication**, or CI can't publish.
+3. In this repo, go to **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, name it `NPM_TOKEN` and paste the token.
+
+Granular write tokens expire. Note the expiry date and replace the secret before then, or the next release will fail at the publish step.
 
 ## Contributing
 
