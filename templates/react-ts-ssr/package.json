@@ -33,7 +33,7 @@
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.54.1",
     "vike": "0.4.256",
-    "vike-react": "^0.6.0",
+    "vike-react": "0.6.32",
     "zod": "^3.24.1"
   },
   "devDependencies": {

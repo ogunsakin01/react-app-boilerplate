@@ -289,8 +289,8 @@ importers:
         specifier: 0.4.256
         version: 0.4.256(react-streaming@0.4.21(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(vite@6.4.4(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.2)(yaml@2.9.1))
       vike-react:
-        specifier: ^0.6.0
-        version: 0.6.29(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vike@0.4.256(react-streaming@0.4.21(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(vite@6.4.4(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.2)(yaml@2.9.1)))
+        specifier: 0.6.32
+        version: 0.6.32(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vike@0.4.256(react-streaming@0.4.21(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(vite@6.4.4(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.2)(yaml@2.9.1)))
       zod:
         specifier: ^3.24.1
         version: 3.25.76
@@ -5228,8 +5228,8 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  vike-react@0.6.29:
-    resolution: {integrity: sha512-LNepTBuycGMxf3ZqCFws/vWlnxmcPrv/QSiGHWn+dWK8uSaYTAK+jSrLY6FnXyHy2e/fCTTFCWBhpr8l1ku9tA==}
+  vike-react@0.6.32:
+    resolution: {integrity: sha512-UMiubZXhdW2lzltzdaQNWioLIOKF5DMHDF5e+iccow05RSToy6Xaj32MsmFZygUZDR80NzSQdf+Yp85GfWjppw==}
     peerDependencies:
       react: '>=19'
       react-dom: '>=19'
@@ -10704,7 +10704,7 @@ snapshots:
     dependencies:
       react: 19.3.0
 
-  vike-react@0.6.29(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vike@0.4.256(react-streaming@0.4.21(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(vite@6.4.4(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.2)(yaml@2.9.1))):
+  vike-react@0.6.32(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vike@0.4.256(react-streaming@0.4.21(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(vite@6.4.4(@types/node@26.6.4)(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.51.2)(yaml@2.9.1))):
     dependencies:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
