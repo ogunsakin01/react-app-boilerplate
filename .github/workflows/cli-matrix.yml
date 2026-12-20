@@ -61,7 +61,7 @@ jobs:
           mkdir -p "$CLI_DIR"
           (cd cli/create-atomic-react && pnpm pack --pack-destination "$CLI_DIR")
           tar xzf "$CLI_DIR"/create-atomic-react-*.tgz -C "$CLI_DIR"
-          (cd "$CLI_DIR/package" && npm install --omit=dev --no-audit --no-fund)
+          (cd "$CLI_DIR/package" && npm pkg delete devDependencies && npm install --omit=dev --no-audit --no-fund)
           echo "bin=$CLI_DIR/package/dist/index.js" >> "$GITHUB_OUTPUT"
 
       - name: Scaffold via CLI + rewrite deps to tarballs
